@@ -1,0 +1,7 @@
+Bluetooth:
+
+2. ESP32 to send AT Commands via Bluetooth [OBD2 -(Bluetooth)- ESP32 -(UART)- Serial Monitor]
+3. Retrieve & Send ELM Data to Database via GSM through HTTP requests
+
+Ideas:
+When GSM signal temporarily not found, store the ELM data in local SD card, then when signal is restored, batch wise send the stored data and clear space.

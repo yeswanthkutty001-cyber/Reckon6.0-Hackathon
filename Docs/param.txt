@@ -1,0 +1,11 @@
+vehicle_id, speed, rpm, throttle, g_force, acceleration, brake_pressure, 
+               steering_angle, latitude, longitude, timestamp
+
+
+Engine RPM
+Vehicle Speed
+Throttle Position
+Short-Term Fuel Trim
+Long-Term Fuel Trim
+Boost Pressure
+Average fuel consumption
